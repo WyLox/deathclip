@@ -1,0 +1,18 @@
+# Build
+build/
+out/
+bin/
+
+# Gradle
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.eclipse
+
+# Claude Code (internal, not for the repo)
+CLAUDE.md
+.claude/

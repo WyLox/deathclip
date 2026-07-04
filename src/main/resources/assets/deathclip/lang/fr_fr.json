@@ -1,0 +1,32 @@
+{
+  "deathclip.config.title": "Configuration DeathClip",
+
+  "deathclip.config.category.obs": "Connexion OBS",
+  "deathclip.config.host": "Hôte",
+  "deathclip.config.host.desc": "Adresse du serveur WebSocket OBS. Laisse localhost si OBS tourne sur la même machine.",
+  "deathclip.config.port": "Port",
+  "deathclip.config.port.desc": "Port du serveur WebSocket OBS (par défaut : 4455).",
+  "deathclip.config.password": "Mot de passe",
+  "deathclip.config.password.desc": "Mot de passe WebSocket OBS. Laisse vide si aucun mot de passe n'est défini dans OBS.",
+  "deathclip.config.delaySeconds": "Délai (secondes)",
+  "deathclip.config.delaySeconds.desc": "Secondes à attendre après le déclenchement avant de sauvegarder. Utile pour capturer quelques secondes supplémentaires.",
+
+  "deathclip.config.category.triggers": "Déclencheurs",
+  "deathclip.config.trigger.death": "À la mort",
+  "deathclip.config.trigger.death.desc": "Sauvegarde le replay buffer quand tu meurs.",
+  "deathclip.config.trigger.kill": "Au kill",
+  "deathclip.config.trigger.kill.desc": "Sauvegarde le replay buffer quand tu tues un mob ou un joueur.",
+  "deathclip.config.trigger.advancement": "À l'avancement",
+  "deathclip.config.trigger.advancement.desc": "Sauvegarde le replay buffer quand tu obtiens un avancement.",
+  "deathclip.config.trigger.manualKey": "Touche manuelle (F8)",
+  "deathclip.config.trigger.manualKey.desc": "Sauvegarde le replay buffer en appuyant sur une touche. Reconfigurable dans Options > Contrôles > DeathClip.",
+
+  "deathclip.config.group.lowHealth": "Santé critique",
+  "deathclip.config.trigger.lowHealth": "À la santé critique",
+  "deathclip.config.trigger.lowHealth.desc": "Sauvegarde le replay buffer quand ta vie passe sous le seuil.",
+  "deathclip.config.trigger.lowHealthThreshold": "Seuil de vie (coeurs)",
+  "deathclip.config.trigger.lowHealthThreshold.desc": "Sauvegarde quand ta vie passe sous ce nombre de coeurs (ex : 3.0 = 3 coeurs = 6 PV).",
+
+  "key.deathclip.save": "Sauvegarder clip OBS",
+  "category.deathclip": "DeathClip"
+}

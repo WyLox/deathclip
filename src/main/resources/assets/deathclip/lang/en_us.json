@@ -1,0 +1,32 @@
+{
+  "deathclip.config.title": "DeathClip Configuration",
+
+  "deathclip.config.category.obs": "OBS Connection",
+  "deathclip.config.host": "Host",
+  "deathclip.config.host.desc": "OBS WebSocket server host. Leave as localhost if OBS runs on the same machine.",
+  "deathclip.config.port": "Port",
+  "deathclip.config.port.desc": "OBS WebSocket server port (default: 4455).",
+  "deathclip.config.password": "Password",
+  "deathclip.config.password.desc": "OBS WebSocket password. Leave empty if no password is set in OBS.",
+  "deathclip.config.delaySeconds": "Delay (seconds)",
+  "deathclip.config.delaySeconds.desc": "How many seconds to wait after a trigger fires before saving. Useful to capture a few seconds of aftermath.",
+
+  "deathclip.config.category.triggers": "Triggers",
+  "deathclip.config.trigger.death": "On Death",
+  "deathclip.config.trigger.death.desc": "Save the replay buffer when you die.",
+  "deathclip.config.trigger.kill": "On Kill",
+  "deathclip.config.trigger.kill.desc": "Save the replay buffer when you kill a mob or another player.",
+  "deathclip.config.trigger.advancement": "On Advancement",
+  "deathclip.config.trigger.advancement.desc": "Save the replay buffer when you earn an advancement.",
+  "deathclip.config.trigger.manualKey": "Manual Keybind (F8)",
+  "deathclip.config.trigger.manualKey.desc": "Save the replay buffer by pressing a key. The key can be rebound in Options > Controls > DeathClip.",
+
+  "deathclip.config.group.lowHealth": "Low Health",
+  "deathclip.config.trigger.lowHealth": "On Low Health",
+  "deathclip.config.trigger.lowHealth.desc": "Save the replay buffer when your health drops below the threshold.",
+  "deathclip.config.trigger.lowHealthThreshold": "Health Threshold (hearts)",
+  "deathclip.config.trigger.lowHealthThreshold.desc": "Save when your health drops below this many hearts (e.g. 3.0 = 3 hearts = 6 HP).",
+
+  "key.deathclip.save": "Save OBS Clip",
+  "category.deathclip": "DeathClip"
+}
